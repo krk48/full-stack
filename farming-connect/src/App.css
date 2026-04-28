@@ -1,0 +1,10 @@
+/* small shadow for hero title (optional) */
+.drop-shadow-lg {
+  text-shadow: 0 6px 18px rgba(6, 23, 13, 0.12);
+}
+
+/* nice button focus outline */
+button:focus {
+  outline: 3px solid rgba(34,197,94,0.25);
+  outline-offset: 2px;
+}
