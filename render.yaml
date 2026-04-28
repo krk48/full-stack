@@ -32,7 +32,6 @@ services:
   - type: web
     runtime: static
     name: farming-connect-web
-    plan: free
     rootDir: farming-connect
     buildCommand: npm install && npm run build
     staticPublishPath: dist
